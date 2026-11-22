@@ -61,6 +61,7 @@ Built-in tools and third-party plugins use the same contract, slots and runtime 
 | [cursor-highlight](https://github.com/openpen-platform/openpen-cursor-highlight) | Cursor glow halo with click ripples |
 | [whiteboard](https://github.com/openpen-platform/openpen-whiteboard) | One-tap whiteboard or blackboard backdrop |
 | [step-marker](https://github.com/openpen-platform/openpen-step-marker) | Numbered markers for sequential annotations |
+| [attention-box](https://github.com/openpen-platform/openpen-attention-box) | Coloured frames that point viewers to an area, then fade on their own |
 
 Build your own in about five minutes:
 
