@@ -17,9 +17,9 @@
     "@openpen/module-api": "*",
     "openpen-cli": "*",
     "typescript": "^6.0.3",
-    "vue": "^3.5.44",
+    "vue": "^3.5.46",
     "vitest": "~3.2.4",
-    "vue-tsc": "~3.3.0"
+    "vue-tsc": "~3.3.14"
   },
   "license": "MIT"
 }
