@@ -19,7 +19,7 @@
     "typescript": "^6.0.3",
     "vue": "^3.5.46",
     "vitest": "~3.2.4",
-    "vue-tsc": "~3.3.14"
+    "vue-tsc": "~3.4.5"
   },
   "license": "MIT"
 }
